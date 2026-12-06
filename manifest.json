@@ -1,0 +1,20 @@
+{
+  "name": "Nur Vakitleri — Ezan, Kur'an & Akıl Hocası",
+  "short_name": "Nur Vakitleri",
+  "description": "81 il namaz vakitleri, 114 surelik Kur'an okuyucu, sesli tilavet, zikirmatik, kıble pusulası ve Nur Akıl Hocası.",
+  "start_url": "./app.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1221",
+  "theme_color": "#0b1221",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
