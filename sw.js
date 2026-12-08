@@ -1,10 +1,12 @@
-const CACHE_NAME = 'nur-vakitleri-web-v22';
+const CACHE_NAME = 'nur-vakitleri-web-v23';
 const CORE_ASSETS = [
   './',
   './index.html',
   './app.html',
   './manifest.json',
-  './icon.svg'
+  './icon.svg',
+  './icon-512.png',
+  './apple-touch-icon.png'
 ];
 
 self.addEventListener('install', (event) => {
